@@ -41,7 +41,7 @@ This project analyzes direct telemarketing campaign records for a Portuguese ban
 **Methodology:** Aggregated sign-ups (`COUNT(*) FILTER (WHERE sign_ups = 'yes')`), total clients (`COUNT(*)`), and conversion rate (%) grouped by `campaign` call count.
 
 **Visualization:**
-![Campaign Call Diminishing Returns](visualizations/q1_campaign_call_diminishing_returns.png)
+![Campaign Call Diminishing Returns](visualizations/q1_campaign_conversion_by_call_count.png)
 
 **Key Findings:**
 - **Call 1** delivers **14.60%** conversion (2,561 / 17,544 clients), generating nearly half of all sign-ups in the non-zero call export and sitting well above the **~11.70%** baseline.
